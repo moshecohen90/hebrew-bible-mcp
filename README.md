@@ -50,14 +50,6 @@ Every result links back to the canonical page on hebrewbible.app so answers can 
 The assistant calls `get_chapter(book="Psalms", chapter=23, language="he")` and cites
 `https://hebrewbible.app/he/texts/Psalms.23`.
 
-## Sister servers
-
-The same MCP serves the other corpora on their own domains:
-
-- Mishnah - `https://mishnah.app/mcp`
-- Talmud Bavli - `https://talmudbavli.app/mcp`
-- Talmud Yerushalmi (Jerusalem) - `https://talmudjerusalem.app/mcp`
-
 ## About
 
 Free to read; the biblical text and classical commentaries are in the public domain.

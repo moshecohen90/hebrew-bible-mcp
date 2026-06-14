@@ -57,9 +57,3 @@ The assistant calls `get_chapter(book="Psalms", chapter=23, language="he")` and 
 
 See <https://hebrewbible.app> or contact **report@hebrewbible.app**.
 Privacy policy: <https://hebrewbible.app/en/about/documents/privacy_policy>
-
-## Sister servers
-
-- Mishnah - `https://mishnah.app/mcp`
-- Talmud Bavli - `https://talmudbavli.app/mcp`
-- Talmud Yerushalmi (Jerusalem) - `https://talmudjerusalem.app/mcp`
