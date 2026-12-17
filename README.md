@@ -2,14 +2,14 @@
 
 A public, no-auth **Model Context Protocol (MCP)** server (and read API) for the
 **Hebrew Bible / Tanakh** - the Torah, Nevi'im, and Ketuvim. **Read Hebrew Bible
-verses and chapters online in Hebrew and 10 languages**, and browse guided study
-plans. Connect it to **Claude** or **ChatGPT** in one step. Served by
+verses and chapters online in Hebrew and 14 more languages**, read the classic commentaries, look up
+biblical Hebrew words, and browse guided study plans. Connect it to **Claude** or **ChatGPT** in one step. Served by
 [hebrewbible.app](https://hebrewbible.app).
 
 - **Endpoint:** `https://hebrewbible.app/mcp` (Streamable HTTP, JSON-RPC, no authentication)
 - **Server card:** https://hebrewbible.app/.well-known/mcp/server-card.json
 - **Agent skill:** https://hebrewbible.app/.well-known/agent-skills/index.json
-- **Languages:** English, Hebrew (with nikud + cantillation), French, Spanish, Portuguese, Russian, German, Italian, Polish, Korean
+- **Languages:** English, Hebrew (with nikud + cantillation), French, Spanish, Portuguese, Russian, German, Italian, Polish, Korean, Yiddish, Indonesian, Tagalog, Chinese, Arabic
 - **Docs:** [CONNECTOR.md](./CONNECTOR.md) · **Privacy:** [PRIVACY.md](./PRIVACY.md)
 
 ## Tools
@@ -19,6 +19,8 @@ plans. Connect it to **Claude** or **ChatGPT** in one step. Served by
 | `list_books` | List every book of the Tanakh with its English and localized name. |
 | `get_chapter` | Return the full text of a chapter (every verse) in any supported language. |
 | `get_verse` | Return one specific verse (e.g. Genesis 1:1) in any supported language. |
+| `hebrew_word` | Meaning, root and frequency of a biblical Hebrew word, with a verse it appears in (words of the course "Biblical Hebrew: a verse a day"). |
+| `get_commentaries` | What the classic commentators (meforshim, such as Rashi) say on one verse, quoted with their edition and license. |
 | `list_subjects` | List browseable subjects (Weekly Torah Portion, Holidays, Tehillim, Bible Stories, ...). |
 | `browse_subject` | List study plans and articles for a subject or topic, paginated. |
 | `get_plan` | Get a study plan's title, description, and day-by-day schedule. |

@@ -12,7 +12,7 @@ Claude, ChatGPT, and other MCP-compatible clients.
 ## What it does
 
 Reads and cites the Hebrew Bible (Tanakh) - Torah, Nevi'im, and Ketuvim - in Hebrew
-(with vowel points and cantillation) and 10 languages, and lets you browse guided
+(with vowel points and cantillation) and 14 more languages, and lets you browse guided
 study plans and articles. Every result links back to the canonical page on
 hebrewbible.app so answers can be cited.
 
@@ -23,12 +23,14 @@ hebrewbible.app so answers can be cited.
 | `list_books` | `language?` | Every book with its English + localized name and a link. |
 | `get_chapter` | `book`, `chapter`, `language?` | The full text of a chapter (every verse). |
 | `get_verse` | `book`, `chapter`, `verse`, `language?` | One specific verse. |
+| `hebrew_word` | `word`, `language?` | A biblical Hebrew word's meaning, root, frequency and a verse it appears in. |
+| `get_commentaries` | `book`, `chapter`, `verse`, `language?` | Classic commentaries (such as Rashi) on one verse, with edition and license. |
 | `list_subjects` | `language?` | Browseable subjects (Parsha, Holidays, Tehillim, Stories, ...). |
 | `browse_subject` | `subject`, `language?`, `cursor?` | Study plans + articles for a subject, paginated. |
 | `get_plan` | `plan`, `language?` | A plan's title, description, and day-by-day schedule. |
 
 Languages: English, Hebrew, French, Spanish, Portuguese, Russian, German, Italian,
-Polish, Korean. Book names and languages are provided as enums in `tools/list`, so the
+Polish, Korean, Yiddish, Indonesian, Tagalog, Chinese, Arabic. Book names and languages are provided as enums in `tools/list`, so the
 client always offers valid values.
 
 ## How to connect
