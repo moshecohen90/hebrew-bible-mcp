@@ -1,6 +1,6 @@
 # Privacy Policy - Hebrew Bible (Tanakh) MCP Server
 
-_Last updated: 2026-06-12_
+_Last updated: 2026-12-26_
 
 The Hebrew Bible (Tanakh) MCP server at `https://hebrewbible.app/mcp` is a public,
 read-only service for reading biblical text and browsing study plans. It is part of
@@ -24,7 +24,7 @@ for, receives, or stores passwords, tokens, API keys, or any personal credential
 A request contains only the parameters needed to fetch content - e.g. book, chapter,
 verse, and language for a passage, or a subject and language for browsing plans. The
 server returns the requested public text and a link back to the source page. It does
-**not** collect, store, sell, or share personal data. Transient server logs (such as
+**not** sell personal data. Transient server logs (such as
 timestamps and IP addresses) may be retained briefly for security and reliability, as
 described in the full hebrewbible.app Privacy Policy linked above.
 
