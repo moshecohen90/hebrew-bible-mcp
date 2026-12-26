@@ -4,10 +4,23 @@
   "title": "Hebrew Bible (Tanakh)",
   "description": "Read Hebrew Bible (Tanakh) verses in Hebrew + 14 languages, commentaries, word study, study plans.",
   "version": "1.0.1",
+  "websiteUrl": "https://hebrewbible.app/en/content/hebrew-bible-ai-connector",
   "repository": {
     "url": "https://github.com/moshecohen90/hebrew-bible-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://hebrewbible.app/assets/icons/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://hebrewbible.app/assets/icon/logo-square.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

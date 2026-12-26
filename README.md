@@ -54,7 +54,7 @@ The assistant calls `get_chapter(book="Psalms", chapter=23, language="he")` and 
 
 ## About
 
-Free to read; the biblical text and classical commentaries are in the public domain.
+Free to read. Each commentary is returned with its own edition and license.
 This repository contains only public metadata and documentation for the hosted MCP
 server - there is no proprietary code here.
 
